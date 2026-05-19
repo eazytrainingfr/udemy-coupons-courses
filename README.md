@@ -2,7 +2,7 @@
 https://www.udemy.com/course/jenkins-cicd-pour-devops/?couponCode=7D0BF2EB1F689EE1DECE
 
 2. Projets DevOps - Mettez en oeuvre 7 projets CICD réels [2025]:  
-https://www.udemy.com/course/projets-devops-mettez-en-oeuvre-7-projets-cicd-reels/?couponCode=DD3D735D758CBBDF68D5
+https://www.udemy.com/course/projets-devops-mettez-en-oeuvre-7-projets-cicd-reels/?couponCode=5182F5DCC037C6D76B1B
 
 3. Générez des compléments de revenu à l'aide de la formation [2025]:  
 https://www.udemy.com/course/generez-des-complements-de-revenu-a-laide-de-la-formation/?couponCode=DC0D47F04FBD648CF0C9
@@ -17,7 +17,7 @@ https://www.udemy.com/course/loadbalancing-et-haute-disponibilite-avec-haproxy-e
 https://www.udemy.com/course/azure-devops-mettez-en-place-votre-cicd-dans-le-cloud/?couponCode=CBBB380C1B01FB7474F6
 
 7. TEKTON : Réalisez des pipelines Kubernetes-Native en [2025]:  
-https://www.udemy.com/course/tekton-realisez-des-pipelines-kubernetes-native/?couponCode=93399BFE466E5084AF79
+https://www.udemy.com/course/tekton-realisez-des-pipelines-kubernetes-native/?couponCode=775EBE086B7E641BBF67
 
 8. OpenStack : Déployez et Administrez votre Cloud Privé [2025]:  
 https://www.udemy.com/course/openstack-deployez-et-administrez-votre-cloud-prive/?couponCode=F39A1C85F4D56B3558BE
@@ -50,7 +50,7 @@ https://www.udemy.com/course/applications-microservices-et-cloud-native-kubernet
 https://www.udemy.com/course/devenez-site-reliability-engineer-sre-helm-operator-k8s/?couponCode=8DC9A62DD200A1C060C7 
 
 18. GitOps avec ArgoCD : Continuous Delivery on Kubernetes DevOps [2025]:  
-https://www.udemy.com/course/gitops-avec-argocd-continuous-delivery-on-kubernetes-devops/?couponCode=83167D59495DEFF44CB2 
+https://www.udemy.com/course/gitops-avec-argocd-continuous-delivery-on-kubernetes-devops/?couponCode=E02A7AE3CFBA89AB74FA 
 
 19. Apprenez à orchestrer vos microservices avec Docker-Swarm [2025]:  
 https://www.udemy.com/course/apprenez-a-orchestrer-vos-microservices-avec-docker-swarm/?couponCode=B4E0C46FB50D2A1B9C94
@@ -62,7 +62,7 @@ https://www.udemy.com/course/preparez-la-certification-aws-cloud-practitioner/?c
 https://www.udemy.com/course/preparez-la-certification-azure-fundamental-az-900/?couponCode=57B98901BAAE19C2F917 
 
 22. Vagrant pour DevOps : Créez vos infras facilement [2025]:  
-https://www.udemy.com/course/vagrant-pour-devops-creez-vos-infras-facilement/?couponCode=EF90D2353A0B02BA4BDF 
+https://www.udemy.com/course/vagrant-pour-devops-creez-vos-infras-facilement/?couponCode=69EF78B527D6EC264952
 
 23. Sécurisez vos applications Docker sur AWS en HTTPS [2026]:  
 https://www.udemy.com/course/securisez-vos-applications-sur-le-cloud-en-https-letsencrypt/?couponCode=7017A58E853F408C7D52
@@ -71,13 +71,13 @@ https://www.udemy.com/course/securisez-vos-applications-sur-le-cloud-en-https-le
 https://www.udemy.com/course/reussir-son-entretien-dembauche-a-lere-du-devops/?couponCode=57DC37354C9DAAB613D3 
 
 25. OpenShift : les bases pour débutant [2025]:  
-https://www.udemy.com/course/openshift-les-bases-pour-debutant/?couponCode=B1B4A72BFDAF7477F3C8
+https://www.udemy.com/course/openshift-les-bases-pour-debutant/?couponCode=3EEB730DF81189E35D83
 
 26. Terraform : Passez la certification HashiCorp Associate [2026]:  
 https://www.udemy.com/course/terraform-passez-la-certification-hashicorp-associate/?couponCode=76C1BD17B15FC3E66E9E 
 
 27. Terraform : Les bases indispensables [2026]:  
-https://www.udemy.com/course/terraform-les-bases-indispensables/?couponCode=49718109CFA5A70D68C5
+https://www.udemy.com/course/terraform-les-bases-indispensables/?couponCode=49B6B4C26309B77D25B9
 
 28. Git : Les bases indispensables [2026]:  
 https://www.udemy.com/course/git-les-bases-indispensables/?couponCode=0BECFB572B102AC356B9 
@@ -86,7 +86,7 @@ https://www.udemy.com/course/git-les-bases-indispensables/?couponCode=0BECFB572B
 https://www.udemy.com/course/ansible-pour-devops/?couponCode=FFAFF2FE9D59FB78C395
 
 30. Kubernetes : Les bases indispensables pour DevOps [2026]:  
-https://www.udemy.com/course/kubernetes-les-bases-indispensables/?couponCode=FF68D4B71CE4C6F59B17  
+https://www.udemy.com/course/kubernetes-les-bases-indispensables/?couponCode=3D0BFB3B6D9F697DD6A8  
 
 31. Docker pour DevOps [2025]:  
 https://www.udemy.com/course/docker-pour-devops/?couponCode=B5714A37C767E91066C9
