@@ -59,7 +59,7 @@ https://www.udemy.com/course/apprenez-a-orchestrer-vos-microservices-avec-docker
 https://www.udemy.com/course/preparez-la-certification-aws-cloud-practitioner/?couponCode=E6D1B4D46EFE20FD8F32 
 
 21. Préparez la certification Azure Fundamental : AZ-900 [2026]:  
-https://www.udemy.com/course/preparez-la-certification-azure-fundamental-az-900/?couponCode=57B98901BAAE19C2F917 
+https://www.udemy.com/course/preparez-la-certification-azure-fundamental-az-900/?couponCode=C658AD57BF7F8B858361 
 
 22. Vagrant pour DevOps : Créez vos infras facilement [2026]:  
 https://www.udemy.com/course/vagrant-pour-devops-creez-vos-infras-facilement/?couponCode=69EF78B527D6EC264952
@@ -68,7 +68,7 @@ https://www.udemy.com/course/vagrant-pour-devops-creez-vos-infras-facilement/?co
 https://www.udemy.com/course/securisez-vos-applications-sur-le-cloud-en-https-letsencrypt/?couponCode=F678C3D2B90CB69170D5
 
 24. Réussir son entretien d'embauche à l'ère du DevOps [2026]:  
-https://www.udemy.com/course/reussir-son-entretien-dembauche-a-lere-du-devops/?couponCode=57DC37354C9DAAB613D3 
+https://www.udemy.com/course/reussir-son-entretien-dembauche-a-lere-du-devops/?couponCode=C3AD82DC43AC39243D47 
 
 25. OpenShift : les bases pour débutant [2026]:  
 https://www.udemy.com/course/openshift-les-bases-pour-debutant/?couponCode=3EEB730DF81189E35D83
