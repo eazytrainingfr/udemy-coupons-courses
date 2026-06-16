@@ -88,6 +88,9 @@ https://www.udemy.com/course/ansible-pour-devops/?couponCode=E07AB4017E9E12E36AA
 30. Kubernetes : Les bases indispensables pour DevOps [2026]:  
 https://www.udemy.com/course/kubernetes-les-bases-indispensables/?couponCode=3D0BFB3B6D9F697DD6A8  
 
+31. GitLab : CI/CD pour DevOps [2026]
+https://www.udemy.com/course/gitlab-cicd-pour-devops-2026/?couponCode=117513B89BF6C7EAADCB
+
 31. Docker pour DevOps [2026]:  
 https://www.udemy.com/course/docker-pour-devops/?couponCode=0D3A6869741E48620173
 
